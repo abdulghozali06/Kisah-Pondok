@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+ <html lang="id">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Cerita Pertama Kali di Pondok</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ </head>
+ <body>
+     <!-- Header Sederhana -->
+     <header>
+         <div class="container">
+             <h1><i class="fas fa-book-quran"></i> Cerita Pertama Kali di Pondok</h1>
+         </div>
+     </header>
+     <!-- Bagian Cerita -->
+     <section class="cerita-pondok">
+         <div class="container">
+             <div class="kartu-cerita">
+                 <img src="img/foto-pondok.jpg" alt="Gambar Pondok Pesantren" class="foto-pondok">
+                 <div class="isi-cerita">
+                     <p>Pada saat pertama kali di<span class="highlight">pondok</span> aku gak betah banget dan takut banget,</p>
+                     <p>karena pada saat itu aku mengira bahwa kakak kelas aku itu adalah orang yang gak baik</p>
+                     <p>namun itu adalah hal yang wajar karena gak semua orang yang bisa baik dipondok,</p>
+                     <p>karena aku takut dengan kakak kelas aku aku pun langsung pergi ke lemari yang sudah disediakan oleh pondok,</p>
+                     <p>tapi entah kenapa aku hanya merasa bahwa aku berpikiran yang tidak benar karena sebenarnya mereka itu baik, tetapi aku tidak tahu apakah mereka itu baik atau tidak karena rasanya setiap teman sekelas aku yang aku kenal dan belum dikenal melihat aku entah kenapa mereka mengatakan hal yang serupa bahwa aku itu mirip orang luar negeri karena aku sangat putih pada saat aku pertama kali dipondok.</p>
+                 </div>
+                 <div class="penutup">
+                     <p>— Cerita Pengalaman Pertama di Pondok</p>
+                 </div>
+             </div>
+         </div>
+     </section>
+     <!-- Footer -->
+     <footer>
+         <div class="container">
+             <p><i class="fas fa-heart"></i> Dibuat dengan cinta untuk mengabadikan momen pertama di pondok</p>
+             <p>&copy; 2026</p>
+         </div>
+     </footer>
+ </body>
+ </html>
